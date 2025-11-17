@@ -1,0 +1,57 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: black;
+    font-family: Arial, sans-serif;
+    touch-action: none;
+}
+
+#intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+#intro h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+#intro button {
+    padding: 15px 30px;
+    background: #ffffff;
+    color: #000;
+    border: none;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: none;
+}
+
+#dirtyCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+}
